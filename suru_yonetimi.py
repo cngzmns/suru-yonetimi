@@ -9,7 +9,7 @@ st.set_page_config(page_title="AYILDIZ Sürü Yönetimi", page_icon="🐄", layo
 
 db_sifre = st.secrets["DB_SIFRE"]
 uygulama_sifre = st.secrets["UYGULAMA_SIFRESI"]
-sunucu = "aws-0-eu-central-1." + "pooler.supabase.com:6543/postgres"
+sunucu = "aws-1-ap-northeast-1."
 DATABASE_URL = f"postgresql://postgres.ltehqwfizdwdppbkyphm:{db_sifre}@{sunucu}"
 
 @st.cache_resource
